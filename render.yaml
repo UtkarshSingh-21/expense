@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: personal-expense-management-system
+    env: node
+    rootDir: .
+    buildCommand: npm run install-all && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
